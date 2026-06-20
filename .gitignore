@@ -1,0 +1,22 @@
+# Secrets — never commit your real .env
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated model artifacts (regenerated on first run)
+models/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
